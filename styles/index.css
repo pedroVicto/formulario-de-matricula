@@ -1,0 +1,34 @@
+@import url(global.css);
+@import url(layout.css);
+@import url(forms.css);
+
+
+button {
+    all: unset;
+    font-weight: 500;
+    color: var(--text-highlight);
+    padding: .75rem 1.5rem;
+    border-radius: 0.5rem;
+
+    cursor: pointer;
+
+    &.btn-primary {
+        color: white;
+        background-color: #E43A12;
+    }
+
+    &.btn-secondary {
+        margin-left: auto;
+        border: 2px solid var(--text-highlight);
+    }
+
+    &.btn-primary:hover {
+        background-color: #F3541C;
+    }
+
+    &.btn-secondary:hover {
+        background-color: var(--surface-secondary);
+        border-color: var(--stroke-highlight);
+        color: var(--stroke-highlight);
+    }
+}
